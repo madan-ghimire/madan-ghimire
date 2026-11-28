@@ -41,7 +41,6 @@
 
 <div align="center">
 
-📫 [GitHub](https://github.com/madan-ghimire) • [LinkedIn](https://www.linkedin.com/in/madan-ghimire-21416a143/)
 
 ⭐ Always learning, building, and improving 🚀
 
